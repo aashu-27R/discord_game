@@ -38,17 +38,11 @@ python3 test_game_engine.py   # prints the 1000-game simulation results
 
 - **The game engine and AI are fully tested and verified** -- the numbers
   above are real output from running the code, not projected.
-- **The Discord bot layer (`bot.py`) has not been run against Discord's live
-  gateway.** It was built and syntax/import-verified against the discord.py
-  API, but this environment has no outbound network access to discord.com,
-  so the slash command registration and button interactions have not been
-  confirmed against a real Discord server.
-- **Before treating this as a "deployed" project**, register a bot in the
+- **The Discord bot layer (`bot.py`) has not been verified against a live
+  Discord server yet.** It is built and syntax and import verified against the
+  discord.py API. To run it, register a bot in the
   [Discord Developer Portal](https://discord.com/developers/applications),
-  set `DISCORD_BOT_TOKEN`, run `python3 bot.py`, and confirm `/tictactoe`
-  works in a real server. Once verified, it's fair to describe as deployed;
-  until then, describe it as built and unit-tested, with the live-integration
-  step still pending.
+  set `DISCORD_BOT_TOKEN`, and run `python3 bot.py`.
 
 ## Requirements
 
